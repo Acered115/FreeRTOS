@@ -99,6 +99,7 @@ extern void main_blinky(void);
 extern void main_full(void);
 static void traceOnEnter(void);
 static void AOCS_Demo_Init(void);
+static void TM_Demo_Init(void);
 /*
  * Only the comprehensive demo uses application hook (callback) functions.  See
  * https://www.FreeRTOS.org/a00016.html for more information.
@@ -187,6 +188,7 @@ int main(void) {
     {
         console_print("Starting Reaction Wheel demo\n");
         AOCS_Demo_Init();
+        TM_Demo_Init();
         vTaskStartScheduler();
         for (;;) {
         }
